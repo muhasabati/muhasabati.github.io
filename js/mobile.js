@@ -743,7 +743,7 @@
     }
 
     // Share & copy link
-    const OFFICIAL_URL = 'https://amralimokhtar-creator.github.io/muhasabati/';
+    const OFFICIAL_URL = 'https://muhasabati.github.io/';
     document.getElementById('mShareNativeBtn')?.addEventListener('click', async () => {
       const shareText = t('main.share_msg', 'تطبيق مُحَاسَبَتِي — رفيق المسلم اليومي الشامل (مجاني ١٠٠٪ بدون إعلانات ويعمل أوفلاين): {url}', { url: OFFICIAL_URL });
       if (navigator.share) {

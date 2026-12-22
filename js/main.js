@@ -449,7 +449,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── 9. بطاقة انشر تُؤجَر (مشاركة منسّقة للواتساب، تيليجرام، X، والنسخ) ──
   const getShareUrl = () => {
-    const base = 'https://amralimokhtar-creator.github.io/muhasabati/';
+    const base = 'https://muhasabati.github.io/';
     return i18n() && i18n().isEn() ? `${base}?lang=en` : base;
   };
   const getShareMsg = () => {

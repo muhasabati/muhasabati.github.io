@@ -5843,7 +5843,7 @@ html[data-theme="amoled"] .promo-play-label {
   color: #F6F1E3;
 }
 
-html[data-theme="eye"] .promo-play-btn {
+html[data-theme="eye-comfort"] .promo-play-btn {
   background: linear-gradient(180deg, rgba(247, 239, 220, 0.98) 0%, rgba(238, 227, 202, 0.98) 100%);
 }
 

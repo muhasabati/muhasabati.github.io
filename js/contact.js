@@ -8,7 +8,7 @@
   const SUPPORT_API_URL = 'https://script.google.com/macros/s/AKfycbzLacmn5AefvNbrEVZvaL5YGFZBsp4PSHImoUf0wZl-TMYFkXkRUToIwTIIIE5Ujw9oEA/exec';
   const STORAGE_KEY = 'muhasabati_web_tickets_v1';
   const REPO_RELEASES_URL = 'https://github.com/amralimokhtar-creator/Muhasabati-Releases/releases';
-  const OFFICIAL_SITE_URL = 'https://amralimokhtar-creator.github.io/muhasabati/';
+  const OFFICIAL_SITE_URL = 'https://muhasabati.github.io/';
 
   let activeSubFilter = 'active'; // 'active' | 'archived'
   let activeSupportTab = 'new'; // 'new' | 'track'
