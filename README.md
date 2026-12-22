@@ -1,7 +1,7 @@
 # الموقع الرسمي لتطبيق «مُحَاسَبَتِي» (Muhasabati)
 
 موقع إسلامي تعريفي متكامل ومجاني ١٠٠٪ يستضيفه **GitHub Pages** على الرابط الرسمي:  
-`https://amralimokhtar-creator.github.io/muhasabati/`
+`https://muhasabati.github.io/`
 
 ويحمل نفس هوية التصميم البصرية لتطبيق **مُحَاسَبَتِي** (السمات الأربع، الخطوط العربية الأصيلة، الزخرفة الإسلامية الثمانية، واللون الذهبي `#D4AF37`).
 
@@ -38,7 +38,7 @@
    - تحت **Source** اختر **Deploy from a branch**.
    - اختر الفرع **`main`** والمجلد **`/ (root)`** ثم اضغط **Save**.
 4. خلال دقيقة واحدة سيعمل الموقع تلقائياً بشهادة HTTPS مجانية على:  
-   **`https://amralimokhtar-creator.github.io/muhasabati/`**
+   **`https://muhasabati.github.io/`**
 
 ---
 
